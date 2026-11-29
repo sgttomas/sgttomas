@@ -10,6 +10,7 @@
   const message = gallery.querySelector('[data-gallery-message]');
   const error = gallery.querySelector('[data-gallery-error]');
   const caption = gallery.querySelector('[data-focus-caption]');
+  const openLink = gallery.querySelector('[data-focus-open]');
   const previous = gallery.querySelector('[data-gallery-previous]');
   const next = gallery.querySelector('[data-gallery-next]');
   if (!links.length || !image || !frame || !position || !message || !error || !previous || !next) return;
@@ -50,6 +51,7 @@
       image.alt = link.dataset.description;
       image.width = candidate.naturalWidth;
       image.height = candidate.naturalHeight;
+      if (openLink) openLink.href = link.href;
       if (caption) {
         caption.textContent = link.dataset.caption || '';
         caption.hidden = !caption.textContent;

@@ -6,7 +6,7 @@
   <title>Contact — ~SGTTOMAS</title>
   <meta name="description" content="The images I generate are not specific to, or about anything in particular (usually).  They are how I imagine the path, flow and coherence of matter, energy and life.">
   <link rel="canonical" href="https://sgttomas.com/contact.html">
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=8a95e9f67cf3">
 </head>
 <body class="standard">
   <header class="site-header">
@@ -21,27 +21,39 @@
       <a href="https://twitter.com/sgttomas_art" rel="noopener">Twitter</a>
     </nav>
   </header>
-
   <main>
-<article class="standard-page"><h1>Contact</h1><div class="archive-content prose centered">
-<p>Use the form below and you can expect a response from me.  If you want to discuss the work there is a Dialogue page where you may find a venue for your thoughts.  Happy to hear from you either way.  Or you can find sgttomas out there….</p>
-</div><form class="contact-form" id="contact-form">
-  <label>Email Address <span aria-hidden="true">*</span><input type="email" name="email" required autocomplete="email"></label>
-  <label>Subject <span aria-hidden="true">*</span><input type="text" name="subject" required></label>
-  <label>Message <span aria-hidden="true">*</span><textarea name="message" rows="8" required></textarea></label>
-  <button type="submit">Submit</button>
-</form>
-<script>
-document.getElementById('contact-form').addEventListener('submit', function (event) {
-  event.preventDefault();
-  const values = new FormData(event.currentTarget);
-  const subject = encodeURIComponent(values.get('subject'));
-  const body = encodeURIComponent(values.get('message') + '
-
-From: ' + values.get('email'));
-  window.location.href = 'mailto:sgttomas@protonmail.com?subject=' + subject + '&body=' + body;
-});
-</script></article>
+    <article class="standard-page">
+      <h1>Contact</h1>
+      <div class="archive-content prose centered">
+        <p>Use the form below and you can expect a response from me. If you want to discuss the work there is a <a href="/dialogue.html">Dialogue</a> page where you may find a venue for your thoughts. Happy to hear from you either way. Or you can find sgttomas out there….</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <label>Email Address <span aria-hidden="true">*</span><input type="email" name="email" required autocomplete="email"></label>
+        <label>Subject <span aria-hidden="true">*</span><input type="text" name="subject" required></label>
+        <label>Message <span aria-hidden="true">*</span><textarea name="message" rows="8" required></textarea></label>
+        <button type="submit">Send via email</button>
+      </form>
+      <p class="contact-fallback">Or email directly at <a href="mailto:sgttomas@protonmail.com">sgttomas@protonmail.com</a>.</p>
+      <script>
+      document.getElementById('contact-form').addEventListener('submit', function (event) {
+        event.preventDefault();
+        const values = new FormData(event.currentTarget);
+        const subject = encodeURIComponent(values.get('subject') || '');
+        const body = encodeURIComponent((values.get('message') || '') + '\n\nFrom: ' + (values.get('email') || ''));
+        window.location.href = 'mailto:sgttomas@protonmail.com?subject=' + subject + '&body=' + body;
+      });
+      </script>
+    </article>
   </main>
+  <footer class="site-footer">
+    <p class="footer-mark">~SGTTOMAS</p>
+    <nav aria-label="Footer">
+      <a href="/index.html">Home</a>
+      <a href="/dialogue.html">Dialogue</a>
+      <a href="/dialogue-feed.xml">RSS</a>
+      <a href="/about.html">About</a>
+      <a href="https://twitter.com/sgttomas_art" rel="noopener">Twitter</a>
+    </nav>
+  </footer>
 </body>
 </html>

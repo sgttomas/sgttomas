@@ -1,13 +1,15 @@
 .project-page.project-composition,
 .project-page.intentions-page,
-.project-page.heart-page {
+.project-page.heart-page,
+.project-page.vulnerability-page {
   max-width: 1280px;
 }
 
+/* Meaning 3x3 index */
 .meaning-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 36px 24px;
+  gap: 40px 26px;
   align-items: start;
 }
 
@@ -20,8 +22,15 @@
   align-items: center;
   justify-content: center;
   aspect-ratio: 1;
-  padding: 10px;
-  background: #f7f7f5;
+  padding: 12px;
+  background: var(--surface, #f1eee7);
+  border: 1px solid var(--line, #e2ddd3);
+  transition: border-color .2s ease, background-color .2s ease;
+}
+
+.meaning-square:hover {
+  border-color: rgba(27, 26, 24, .32);
+  background: var(--surface-hover, #e9e4da);
 }
 
 .meaning-square img,
@@ -41,33 +50,64 @@
 
 .meaning-card h2 {
   min-height: 2.8em;
-  margin: 16px 0 10px;
-  font-size: 1rem;
-  line-height: 1.4;
+  margin: 16px 0 8px;
+  font-size: 1.08rem;
+  line-height: 1.38;
 }
 
 .meaning-card details {
   margin-top: 10px;
-  font-size: .9rem;
+  font-size: .92rem;
+  color: var(--muted, #646058);
 }
 
 .meaning-card summary {
   cursor: pointer;
+  color: var(--ink, #1b1a18);
   text-decoration: underline;
-  text-underline-offset: .2em;
+  text-underline-offset: .22em;
+  text-decoration-color: rgba(27, 26, 24, .35);
+}
+
+.meaning-card details p {
+  font-family: var(--font-serif, Georgia, serif);
+  color: var(--ink, #1b1a18);
+  line-height: 1.68;
 }
 
 .meaning-card details p:first-of-type { margin-top: 14px; }
-.meaning-card .work-download { font-size: .85rem; }
-.meaning-afterword { max-width: 780px; margin: 48px auto 0; }
 
+.meaning-card .work-download {
+  display: inline-block;
+  font-size: .8rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--muted, #646058);
+}
+
+.meaning-card .work-download:hover {
+  color: var(--ink, #1b1a18);
+}
+
+.meaning-afterword {
+  max-width: 64ch;
+  margin: 56px auto 0;
+  padding-top: 32px;
+  border-top: 1px solid var(--line, #e2ddd3);
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 1.08rem;
+  line-height: 1.72;
+}
+
+/* Foundations spatial board */
 .composition-scroll { overflow-x: auto; padding: 4px; }
-.composition-hint { color: var(--muted); font-size: .85rem; }
+.composition-hint { color: var(--muted, #646058); font-size: .85rem; margin-bottom: 1.25rem; }
+
 .foundation-board {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-template-areas: "text counsel warning" "roots centre practice" ". mercy abyss";
-  gap: 14px;
+  gap: 16px;
   min-width: 720px;
 }
 
@@ -76,8 +116,15 @@
   align-items: center;
   justify-content: center;
   aspect-ratio: 4 / 3;
-  padding: 6px;
-  background: #f7f7f5;
+  padding: 8px;
+  background: var(--surface, #f1eee7);
+  border: 1px solid var(--line, #e2ddd3);
+  transition: border-color .2s ease, background-color .2s ease;
+}
+
+.foundation-panel:hover {
+  border-color: rgba(27, 26, 24, .35);
+  background: var(--surface-hover, #e9e4da);
 }
 
 .foundation-panel img {
@@ -95,18 +142,49 @@
 .foundation-mercy { grid-area: mercy; }
 .foundation-abyss { grid-area: abyss; }
 
+.foundation-downloads {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line, #e2ddd3);
+  font-size: .92rem;
+  color: var(--muted, #646058);
+}
+
+/* The Heart */
 .heart-studies {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
-  margin-bottom: 64px;
+  margin-bottom: 72px;
+}
+
+.heart-studies a {
+  display: block;
+  padding: 12px;
+  background: var(--surface, #f1eee7);
+  border: 1px solid var(--line, #e2ddd3);
+  transition: border-color .2s ease, background-color .2s ease;
+}
+
+.heart-studies a:hover {
+  border-color: rgba(27, 26, 24, .32);
+  background: var(--surface-hover, #e9e4da);
 }
 
 .heart-studies img {
   width: 100%;
   height: 420px;
   object-fit: contain;
-  background: #f7f7f5;
+}
+
+.story-section {
+  padding-top: 48px;
+  border-top: 1px solid var(--line, #e2ddd3);
+}
+
+.story-section h2 {
+  margin: 0 0 1.6rem;
+  text-align: center;
 }
 
 .story-carousel {
@@ -117,17 +195,56 @@
 .story-carousel .diagram-focus { position: static; }
 .story-carousel .diagram-focus figure { height: min(72svh, 820px); }
 .story-pages { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-.story-pages a { display: grid; place-items: center; min-width: 44px; min-height: 44px; border: 1px solid var(--line); text-decoration: none; }
-.story-pages a[aria-current="true"] { background: var(--ink); color: var(--paper); }
+
+.story-pages a {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--line, #e2ddd3);
+  background: var(--paper, #faf8f4);
+  text-decoration: none;
+  font-size: .9rem;
+}
+
+.story-pages a:hover {
+  border-color: var(--ink, #1b1a18);
+}
+
+.story-pages a[aria-current="true"] {
+  background: var(--ink, #1b1a18);
+  border-color: var(--ink, #1b1a18);
+  color: var(--paper, #faf8f4);
+}
+
 .diagram-controls button:disabled,
-.diagram-controls button[aria-disabled="true"] { opacity: .4; cursor: default; }
-.diagram-caption { margin: 14px 0 0; font-size: .9rem; }
-.story-carousel a:focus-visible { outline: 3px solid #305f9c; outline-offset: 3px; }
-.heart-mountain { display: block; max-width: 980px; margin: 64px auto 0; }
+.diagram-controls button[aria-disabled="true"] { opacity: .35; cursor: default; }
+
+.diagram-caption { margin: 14px 0 0; font-size: .92rem; color: var(--muted, #646058); }
+.story-carousel a:focus-visible { outline: 2px solid var(--accent, #2c4c6b); outline-offset: 3px; }
+
+.heart-mountain {
+  display: block;
+  max-width: 980px;
+  margin: 72px auto 0;
+  padding: 12px;
+  background: var(--surface, #f1eee7);
+  border: 1px solid var(--line, #e2ddd3);
+}
+
 .heart-mountain img { width: 100%; height: auto; }
 
-.decisions-banner { display: block; margin-bottom: 44px; }
+/* Decisions */
+.decisions-banner {
+  display: block;
+  margin-bottom: 44px;
+  padding: 12px;
+  background: var(--surface, #f1eee7);
+  border: 1px solid var(--line, #e2ddd3);
+}
+
 .decisions-banner img { width: 100%; height: auto; object-fit: contain; }
+
 .decisions-board {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr) minmax(0, 1fr);
@@ -137,7 +254,20 @@
   min-width: 660px;
 }
 
-.decisions-board a { display: block; min-width: 0; }
+.decisions-board a {
+  display: block;
+  min-width: 0;
+  padding: 8px;
+  background: var(--surface, #f1eee7);
+  border: 1px solid var(--line, #e2ddd3);
+  transition: border-color .2s ease, background-color .2s ease;
+}
+
+.decisions-board a:hover {
+  border-color: rgba(27, 26, 24, .35);
+  background: var(--surface-hover, #e9e4da);
+}
+
 .decisions-board img { width: 100%; height: auto; }
 .decisions-mind { grid-area: mind; }
 .decisions-call { grid-area: call; }
@@ -145,14 +275,103 @@
 .decisions-coil { grid-area: coil; }
 .decisions-heart { grid-area: heart; }
 
+/* Vulnerability visual essay */
+.vulnerability-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0 0 64px;
+}
+
+.vulnerability-grid a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background: var(--surface, #f1eee7);
+  border: 1px solid var(--line, #e2ddd3);
+  transition: border-color .2s ease, background-color .2s ease;
+}
+
+.vulnerability-grid a:hover {
+  border-color: rgba(27, 26, 24, .32);
+  background: var(--surface-hover, #e9e4da);
+}
+
+.vulnerability-grid img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+}
+
+.vulnerability-grid a.wide-frame {
+  grid-column: 1 / -1;
+}
+
+.vulnerability-meditation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: start;
+  margin: 64px 0;
+  padding: 40px 0;
+  border-top: 1px solid var(--line, #e2ddd3);
+  border-bottom: 1px solid var(--line, #e2ddd3);
+}
+
+.meditation-artwork a,
+.meditation-artwork figure {
+  display: block;
+  margin: 0;
+  padding: 12px;
+  background: var(--surface, #f1eee7);
+  border: 1px solid var(--line, #e2ddd3);
+}
+
+.meditation-artwork img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.meditation-text {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.meditation-text h2 {
+  margin: 0 0 1.1rem;
+  font-size: clamp(1.35rem, 2vw, 1.75rem);
+}
+
+.meditation-link {
+  margin: 1.5rem 0 0;
+  font-family: var(--font-sans, sans-serif);
+  font-size: .82rem;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--muted, #646058);
+}
+
+@media (max-width: 860px) {
+  .vulnerability-meditation {
+    grid-template-columns: 1fr;
+    margin: 44px 0;
+    padding: 32px 0;
+  }
+}
+
 @media (max-width: 720px) {
-  .meaning-grid { gap: 24px 10px; }
-  .meaning-square { padding: 3px; }
+  .meaning-grid { gap: 26px 12px; }
+  .meaning-square { padding: 4px; }
   .meaning-square.taxonomy-pair { gap: 3px; }
-  .meaning-card h2 { min-height: 6.5em; font-size: .78rem; margin-top: 10px; }
-  .meaning-card details, .meaning-card .work-download { font-size: .76rem; }
-  .heart-studies { gap: 12px; margin-bottom: 44px; }
+  .meaning-card h2 { min-height: 5.5em; font-size: .86rem; margin-top: 10px; }
+  .meaning-card details, .meaning-card .work-download { font-size: .78rem; }
+  .heart-studies { gap: 14px; margin-bottom: 44px; }
+  .heart-studies a { padding: 6px; }
   .heart-studies img { height: 260px; }
   .story-carousel .diagram-focus figure { height: min(65svh, 620px); }
-  .decisions-banner { margin-bottom: 28px; }
+  .decisions-banner { margin-bottom: 28px; padding: 6px; }
+  .vulnerability-grid { grid-template-columns: 1fr; gap: 16px; margin-bottom: 44px; }
 }
