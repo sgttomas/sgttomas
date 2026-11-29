@@ -1,0 +1,656 @@
+{
+  "site": "sgttomas.com",
+  "scope": "Editorial visual polish across live pages, Vulnerability visual essay layout, Contact JS fix, markup cleanups, updated sitemap.xml",
+  "authorization": "Owner previewed locally and approved publication; 2026-11-29, website - sgttomas session.",
+  "source_commit": "d8ade63732506b35994e4869cee5d4214f498641",
+  "baseline_kind": "prior merged main commit 89de6aa (with live sitemap.xml preimage drift recorded)",
+  "confirmed_docroot": "/home/sgttiuxx/public_html",
+  "destination_evidence": {
+    "account": "sgttiuxx",
+    "domain": "sgttomas.com",
+    "docroot": "/home/sgttiuxx/public_html",
+    "server": "https://server321.web-hosting.com:2083",
+    "method": "DomainInfo/domains_data",
+    "relationship": "direct"
+  },
+  "started_at": "2026-11-29T20:42:40.305022+00:00",
+  "verified_at": "2026-11-29T20:44:15.300628+00:00",
+  "finished_at": "2026-11-29T20:44:17.879320+00:00",
+  "status": "success",
+  "preflight": [
+    {
+      "path": "assets/site.css",
+      "status": 200,
+      "sha256": "92b33fe3471427b45c8e3c738d810c161df163981629d725a9c5e08608e5529e",
+      "expected_sha256": "92b33fe3471427b45c8e3c738d810c161df163981629d725a9c5e08608e5529e",
+      "matches_git_base": true
+    },
+    {
+      "path": "assets/project-layouts.css",
+      "status": 200,
+      "sha256": "1950027029039db5e90912cc16fb3611039064d6e7c3f2da8af2e78430019a17",
+      "expected_sha256": "1950027029039db5e90912cc16fb3611039064d6e7c3f2da8af2e78430019a17",
+      "matches_git_base": true
+    },
+    {
+      "path": "assets/diagrams-gallery.css",
+      "status": 200,
+      "sha256": "da1b8a01dedc6a43fac33b1b1e2624852153efc8e47ef42a6e1770c4727605f1",
+      "expected_sha256": "da1b8a01dedc6a43fac33b1b1e2624852153efc8e47ef42a6e1770c4727605f1",
+      "matches_git_base": true
+    },
+    {
+      "path": "assets/diagrams-gallery.js",
+      "status": 200,
+      "sha256": "bb45b81fa7642f03f559d7cd70e2dea920f296315cfb7fcec2a1168700d10a24",
+      "expected_sha256": "bb45b81fa7642f03f559d7cd70e2dea920f296315cfb7fcec2a1168700d10a24",
+      "matches_git_base": true
+    },
+    {
+      "path": "assets/blog.css",
+      "status": 200,
+      "sha256": "798c0eca35fec98deab088e15b86e78cf030c30ab585e07e4250cea0e8071cdc",
+      "expected_sha256": "798c0eca35fec98deab088e15b86e78cf030c30ab585e07e4250cea0e8071cdc",
+      "matches_git_base": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "81ae201e222f47009870518331066c423b36e5b90766045f19f3a0a112c0ccb6",
+      "expected_sha256": "81ae201e222f47009870518331066c423b36e5b90766045f19f3a0a112c0ccb6",
+      "matches_git_base": true
+    },
+    {
+      "path": "about.html",
+      "status": 200,
+      "sha256": "fcf2619b76abacf150190c8bb9183ece042e664d5fe79cb6b6aae1c4b70efbab",
+      "expected_sha256": "fcf2619b76abacf150190c8bb9183ece042e664d5fe79cb6b6aae1c4b70efbab",
+      "matches_git_base": true
+    },
+    {
+      "path": "contact.html",
+      "status": 200,
+      "sha256": "5d34995fa580a3bc7e3d0dbbdc0a5adaeacf994cecadd29741a0f725f84f2525",
+      "expected_sha256": "5d34995fa580a3bc7e3d0dbbdc0a5adaeacf994cecadd29741a0f725f84f2525",
+      "matches_git_base": true
+    },
+    {
+      "path": "404.html",
+      "status": 200,
+      "sha256": "dcc155f79132a60fe2b85136be413c464410bb9cc2a0026cb5aedeaceeb48476",
+      "expected_sha256": "dcc155f79132a60fe2b85136be413c464410bb9cc2a0026cb5aedeaceeb48476",
+      "matches_git_base": true
+    },
+    {
+      "path": "meaning.html",
+      "status": 200,
+      "sha256": "3aab645708fdd6a376341d0b9543b15f1ec442b5c3ef9b9c1176c9cb8f39e5dd",
+      "expected_sha256": "3aab645708fdd6a376341d0b9543b15f1ec442b5c3ef9b9c1176c9cb8f39e5dd",
+      "matches_git_base": true
+    },
+    {
+      "path": "foundationofthespiritualpathmapped.html",
+      "status": 200,
+      "sha256": "8f466244a425b2c50161d1dbd53a047a55b49ba5292fca6d72f76a984ee690b6",
+      "expected_sha256": "8f466244a425b2c50161d1dbd53a047a55b49ba5292fca6d72f76a984ee690b6",
+      "matches_git_base": true
+    },
+    {
+      "path": "intentions.html",
+      "status": 200,
+      "sha256": "40587fe2bb7b6ae69de7c9ab26eecbda083958c1f857718c732f4b43e2dfb53e",
+      "expected_sha256": "40587fe2bb7b6ae69de7c9ab26eecbda083958c1f857718c732f4b43e2dfb53e",
+      "matches_git_base": true
+    },
+    {
+      "path": "the-heart.html",
+      "status": 200,
+      "sha256": "b07c34a89631b68ccea369e4b439a4dc44072183005f7aa251ba3e948312087b",
+      "expected_sha256": "b07c34a89631b68ccea369e4b439a4dc44072183005f7aa251ba3e948312087b",
+      "matches_git_base": true
+    },
+    {
+      "path": "dialogue.html",
+      "status": 200,
+      "sha256": "e46b9d720cb281f3a7daff2b9cdd9570ac023e1aaf252b87823654363ca27604",
+      "expected_sha256": "e46b9d720cb281f3a7daff2b9cdd9570ac023e1aaf252b87823654363ca27604",
+      "matches_git_base": true
+    },
+    {
+      "path": "vulnerability.html",
+      "status": 200,
+      "sha256": "c8d1a53aa42d5e0d1372e369c221964d33b5468d906bba181dee55f6b6c66bed",
+      "expected_sha256": "c8d1a53aa42d5e0d1372e369c221964d33b5468d906bba181dee55f6b6c66bed",
+      "matches_git_base": true
+    },
+    {
+      "path": "diagrams.html",
+      "status": 200,
+      "sha256": "0f6cf611bde09c0257ba819ea429f6588c1dd735836505c63e612bec2a44c17f",
+      "expected_sha256": "0f6cf611bde09c0257ba819ea429f6588c1dd735836505c63e612bec2a44c17f",
+      "matches_git_base": true
+    },
+    {
+      "path": "decisions.html",
+      "status": 200,
+      "sha256": "928520b7dc503418d7b1392582e52a789ce60df45c9d7e1d5fbfc7328cf7e5b6",
+      "expected_sha256": "928520b7dc503418d7b1392582e52a789ce60df45c9d7e1d5fbfc7328cf7e5b6",
+      "matches_git_base": true
+    },
+    {
+      "path": "essays/the-true-believer.html",
+      "status": 200,
+      "sha256": "bf751766ee4a8f426d33e4f6ea106eb2fcb49456f29bd89fbcead75cc0a363f0",
+      "expected_sha256": "bf751766ee4a8f426d33e4f6ea106eb2fcb49456f29bd89fbcead75cc0a363f0",
+      "matches_git_base": true
+    },
+    {
+      "path": "essays/my-thoughts-on-humiliation.html",
+      "status": 200,
+      "sha256": "b13ff23107fe2d4c0854ed2bc67fbe0f02c3f90f887d46c9e8b554db91babe8c",
+      "expected_sha256": "b13ff23107fe2d4c0854ed2bc67fbe0f02c3f90f887d46c9e8b554db91babe8c",
+      "matches_git_base": true
+    },
+    {
+      "path": "essays/islam-is.html",
+      "status": 200,
+      "sha256": "e6889b432c5beb67bf13a4c9ebc1446ecc3ba154a14edb060b99ecee88f40a93",
+      "expected_sha256": "e6889b432c5beb67bf13a4c9ebc1446ecc3ba154a14edb060b99ecee88f40a93",
+      "matches_git_base": true
+    },
+    {
+      "path": "essays/inspirations.html",
+      "status": 200,
+      "sha256": "bcd4f0a82e8a1d48c0814b2054c1cec47ae10e04051b7823794752eb10790edc",
+      "expected_sha256": "bcd4f0a82e8a1d48c0814b2054c1cec47ae10e04051b7823794752eb10790edc",
+      "matches_git_base": true
+    },
+    {
+      "path": "essays/self-consciousness.html",
+      "status": 200,
+      "sha256": "fdd05565b0f81b11327c56f2bc72961b5c6d03a12c9701764bd95668ed39e371",
+      "expected_sha256": "fdd05565b0f81b11327c56f2bc72961b5c6d03a12c9701764bd95668ed39e371",
+      "matches_git_base": true
+    },
+    {
+      "path": "essays/exposed.html",
+      "status": 200,
+      "sha256": "741e7ff05e7bd17b2f22d7e9238b6e60b8fefd8a333bf183e76254a4d6844b29",
+      "expected_sha256": "741e7ff05e7bd17b2f22d7e9238b6e60b8fefd8a333bf183e76254a4d6844b29",
+      "matches_git_base": true
+    },
+    {
+      "path": "essays/tell-me-what-you-think.html",
+      "status": 200,
+      "sha256": "8fbd55f259aa947e7853ea45b90c7b5b01e54a3f8e130198a96fe1da4145b050",
+      "expected_sha256": "8fbd55f259aa947e7853ea45b90c7b5b01e54a3f8e130198a96fe1da4145b050",
+      "matches_git_base": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "sha256": "fff5701c8d36c6a912e91c752700a5b1ba7fe42120f9bea817149c8b1c09c4dd",
+      "expected_sha256": "ed7e2d5cf2b518d463ed919240cc6f8be6fa86e8bdd5a99550937476dff3a6eb",
+      "matches_git_base": false
+    }
+  ],
+  "operations": [
+    {
+      "kind": "upload",
+      "path": "assets/site.css",
+      "started_at": "2026-11-29T20:42:52.929415+00:00",
+      "finished_at": "2026-11-29T20:42:57.554209+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "assets/project-layouts.css",
+      "started_at": "2026-11-29T20:42:57.560251+00:00",
+      "finished_at": "2026-11-29T20:43:00.360870+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "assets/diagrams-gallery.css",
+      "started_at": "2026-11-29T20:43:00.366933+00:00",
+      "finished_at": "2026-11-29T20:43:03.367070+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "assets/diagrams-gallery.js",
+      "started_at": "2026-11-29T20:43:03.373779+00:00",
+      "finished_at": "2026-11-29T20:43:06.309878+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "assets/blog.css",
+      "started_at": "2026-11-29T20:43:06.316507+00:00",
+      "finished_at": "2026-11-29T20:43:09.249486+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "index.html",
+      "started_at": "2026-11-29T20:43:09.256447+00:00",
+      "finished_at": "2026-11-29T20:43:12.238036+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "about.html",
+      "started_at": "2026-11-29T20:43:12.244697+00:00",
+      "finished_at": "2026-11-29T20:43:15.187401+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "contact.html",
+      "started_at": "2026-11-29T20:43:15.193762+00:00",
+      "finished_at": "2026-11-29T20:43:18.131641+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "404.html",
+      "started_at": "2026-11-29T20:43:18.137787+00:00",
+      "finished_at": "2026-11-29T20:43:21.028078+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "meaning.html",
+      "started_at": "2026-11-29T20:43:21.034514+00:00",
+      "finished_at": "2026-11-29T20:43:23.870987+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "foundationofthespiritualpathmapped.html",
+      "started_at": "2026-11-29T20:43:23.877200+00:00",
+      "finished_at": "2026-11-29T20:43:26.821149+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "intentions.html",
+      "started_at": "2026-11-29T20:43:26.827827+00:00",
+      "finished_at": "2026-11-29T20:43:29.712464+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "the-heart.html",
+      "started_at": "2026-11-29T20:43:29.718906+00:00",
+      "finished_at": "2026-11-29T20:43:32.607258+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "dialogue.html",
+      "started_at": "2026-11-29T20:43:32.612868+00:00",
+      "finished_at": "2026-11-29T20:43:34.583360+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "vulnerability.html",
+      "started_at": "2026-11-29T20:43:34.590023+00:00",
+      "finished_at": "2026-11-29T20:43:37.404731+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "diagrams.html",
+      "started_at": "2026-11-29T20:43:37.411230+00:00",
+      "finished_at": "2026-11-29T20:43:40.352971+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "decisions.html",
+      "started_at": "2026-11-29T20:43:40.359374+00:00",
+      "finished_at": "2026-11-29T20:43:43.202919+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "essays/the-true-believer.html",
+      "started_at": "2026-11-29T20:43:43.209116+00:00",
+      "finished_at": "2026-11-29T20:43:46.118118+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "essays/my-thoughts-on-humiliation.html",
+      "started_at": "2026-11-29T20:43:46.124526+00:00",
+      "finished_at": "2026-11-29T20:43:49.145560+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "essays/islam-is.html",
+      "started_at": "2026-11-29T20:43:49.151709+00:00",
+      "finished_at": "2026-11-29T20:43:52.083068+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "essays/inspirations.html",
+      "started_at": "2026-11-29T20:43:52.089206+00:00",
+      "finished_at": "2026-11-29T20:43:54.845640+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "essays/self-consciousness.html",
+      "started_at": "2026-11-29T20:43:54.852143+00:00",
+      "finished_at": "2026-11-29T20:43:57.849010+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "essays/exposed.html",
+      "started_at": "2026-11-29T20:43:57.869478+00:00",
+      "finished_at": "2026-11-29T20:44:00.799852+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "essays/tell-me-what-you-think.html",
+      "started_at": "2026-11-29T20:44:00.811639+00:00",
+      "finished_at": "2026-11-29T20:44:03.730147+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    },
+    {
+      "kind": "upload",
+      "path": "sitemap.xml",
+      "started_at": "2026-11-29T20:44:03.746939+00:00",
+      "finished_at": "2026-11-29T20:44:06.669181+00:00",
+      "state": "success",
+      "result": {
+        "confirmed": true,
+        "transport": "text"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/site.css",
+      "status": 200,
+      "expected_sha256": "8a95e9f67cf335b4e9058a702883b60fa63cebc3d9378d34226d767084952033",
+      "sha256": "8a95e9f67cf335b4e9058a702883b60fa63cebc3d9378d34226d767084952033",
+      "verified": true
+    },
+    {
+      "path": "assets/project-layouts.css",
+      "status": 200,
+      "expected_sha256": "7032f963139f53693f3117653d7064bebcc62be558cf6ec0878372c525fa3baa",
+      "sha256": "7032f963139f53693f3117653d7064bebcc62be558cf6ec0878372c525fa3baa",
+      "verified": true
+    },
+    {
+      "path": "assets/diagrams-gallery.css",
+      "status": 200,
+      "expected_sha256": "75345175703ece5d4c54185718ab427d3330db1dab5f781091f3773f858203cc",
+      "sha256": "75345175703ece5d4c54185718ab427d3330db1dab5f781091f3773f858203cc",
+      "verified": true
+    },
+    {
+      "path": "assets/diagrams-gallery.js",
+      "status": 200,
+      "expected_sha256": "9a837933b825cfb887146c7d6bcef927a0b4b41276a23646a31746609e17ecd1",
+      "sha256": "9a837933b825cfb887146c7d6bcef927a0b4b41276a23646a31746609e17ecd1",
+      "verified": true
+    },
+    {
+      "path": "assets/blog.css",
+      "status": 200,
+      "expected_sha256": "2abee57124236e1d31ad695f6805bda4c124287c77b572df7eac1bf6b8b16898",
+      "sha256": "2abee57124236e1d31ad695f6805bda4c124287c77b572df7eac1bf6b8b16898",
+      "verified": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "expected_sha256": "8c3f5367d3b6e97b8fd9410dda3abf4d7f39633cf78513c694520632a03dc6f9",
+      "sha256": "8c3f5367d3b6e97b8fd9410dda3abf4d7f39633cf78513c694520632a03dc6f9",
+      "verified": true
+    },
+    {
+      "path": "about.html",
+      "status": 200,
+      "expected_sha256": "eb4e5d48ac6eed86734476483a3ca11068c8d909cc2f49d03486cc5cbb7826a1",
+      "sha256": "eb4e5d48ac6eed86734476483a3ca11068c8d909cc2f49d03486cc5cbb7826a1",
+      "verified": true
+    },
+    {
+      "path": "contact.html",
+      "status": 200,
+      "expected_sha256": "93e30d24a72ac30de9cd12af61d75290cbc91488736d6e2874aae3572f40ed9b",
+      "sha256": "93e30d24a72ac30de9cd12af61d75290cbc91488736d6e2874aae3572f40ed9b",
+      "verified": true
+    },
+    {
+      "path": "404.html",
+      "status": 200,
+      "expected_sha256": "ac932cec694c43d8a862b9c638afc1425b109c6bcb4398a292fc2e28d621dae0",
+      "sha256": "ac932cec694c43d8a862b9c638afc1425b109c6bcb4398a292fc2e28d621dae0",
+      "verified": true
+    },
+    {
+      "path": "meaning.html",
+      "status": 200,
+      "expected_sha256": "50f73bd44d92f822ada670b030106cfb2929e59beefd598f70230761f7d969f9",
+      "sha256": "50f73bd44d92f822ada670b030106cfb2929e59beefd598f70230761f7d969f9",
+      "verified": true
+    },
+    {
+      "path": "foundationofthespiritualpathmapped.html",
+      "status": 200,
+      "expected_sha256": "23eded8a50b0240a1f6a4b7aff0671a917cb613a92604d592ffe693947dbec85",
+      "sha256": "23eded8a50b0240a1f6a4b7aff0671a917cb613a92604d592ffe693947dbec85",
+      "verified": true
+    },
+    {
+      "path": "intentions.html",
+      "status": 200,
+      "expected_sha256": "57d25e17470d9ce51fd374a0dcaa7a2bb64a65482d8d3ec8831d89d53756c57a",
+      "sha256": "57d25e17470d9ce51fd374a0dcaa7a2bb64a65482d8d3ec8831d89d53756c57a",
+      "verified": true
+    },
+    {
+      "path": "the-heart.html",
+      "status": 200,
+      "expected_sha256": "5bf4b18b598205edec8105394d18feb8c3540036776b396000cb57075b8bc96c",
+      "sha256": "5bf4b18b598205edec8105394d18feb8c3540036776b396000cb57075b8bc96c",
+      "verified": true
+    },
+    {
+      "path": "dialogue.html",
+      "status": 200,
+      "expected_sha256": "bb3f3fc3cde6a314bfa0d07711321a2bd2a6a44fe3d28f179b10cbe22720cc8b",
+      "sha256": "bb3f3fc3cde6a314bfa0d07711321a2bd2a6a44fe3d28f179b10cbe22720cc8b",
+      "verified": true
+    },
+    {
+      "path": "vulnerability.html",
+      "status": 200,
+      "expected_sha256": "ce8062412febeadc12cd97aa4edda7abe1a2eeb6b8b817bf43628de03785f85c",
+      "sha256": "ce8062412febeadc12cd97aa4edda7abe1a2eeb6b8b817bf43628de03785f85c",
+      "verified": true
+    },
+    {
+      "path": "diagrams.html",
+      "status": 200,
+      "expected_sha256": "5a5fec0d12708fe97fc261aace2330db1bca81c3259a5e4828913f06d43971f0",
+      "sha256": "5a5fec0d12708fe97fc261aace2330db1bca81c3259a5e4828913f06d43971f0",
+      "verified": true
+    },
+    {
+      "path": "decisions.html",
+      "status": 200,
+      "expected_sha256": "eb49dc752bc1902bc21e2535ac35ccaa85dd8d8c1ef55e72884859d65f14740b",
+      "sha256": "eb49dc752bc1902bc21e2535ac35ccaa85dd8d8c1ef55e72884859d65f14740b",
+      "verified": true
+    },
+    {
+      "path": "essays/the-true-believer.html",
+      "status": 200,
+      "expected_sha256": "5037e24f75518b2749047aa1f1dc4117576f19cd0e60ded09fd067585a7cc363",
+      "sha256": "5037e24f75518b2749047aa1f1dc4117576f19cd0e60ded09fd067585a7cc363",
+      "verified": true
+    },
+    {
+      "path": "essays/my-thoughts-on-humiliation.html",
+      "status": 200,
+      "expected_sha256": "bda620e616a61defc8fc200763dc0e329c35867fbc2c5c003f6d8cd5346c7d04",
+      "sha256": "bda620e616a61defc8fc200763dc0e329c35867fbc2c5c003f6d8cd5346c7d04",
+      "verified": true
+    },
+    {
+      "path": "essays/islam-is.html",
+      "status": 200,
+      "expected_sha256": "87ef73a59a12860d13dbf777b7b1e63f25ec2e6f84c5591e8d6e62ae83a2ab2d",
+      "sha256": "87ef73a59a12860d13dbf777b7b1e63f25ec2e6f84c5591e8d6e62ae83a2ab2d",
+      "verified": true
+    },
+    {
+      "path": "essays/inspirations.html",
+      "status": 200,
+      "expected_sha256": "0b21af626724feeb0d9bef737c4af3da6e6b02d7debd274ad2daa5b15ebc6944",
+      "sha256": "0b21af626724feeb0d9bef737c4af3da6e6b02d7debd274ad2daa5b15ebc6944",
+      "verified": true
+    },
+    {
+      "path": "essays/self-consciousness.html",
+      "status": 200,
+      "expected_sha256": "1df50e3df9913a82862dfd375e5dcb22a4f93afeb452056027e070a74e3c722b",
+      "sha256": "1df50e3df9913a82862dfd375e5dcb22a4f93afeb452056027e070a74e3c722b",
+      "verified": true
+    },
+    {
+      "path": "essays/exposed.html",
+      "status": 200,
+      "expected_sha256": "2607a44e582c36ac1b536573d517565e52f3236cc9dd608d5670896c45544165",
+      "sha256": "2607a44e582c36ac1b536573d517565e52f3236cc9dd608d5670896c45544165",
+      "verified": true
+    },
+    {
+      "path": "essays/tell-me-what-you-think.html",
+      "status": 200,
+      "expected_sha256": "02caff6ea64eabb6069be93e14e464446e412cd7940ac736ffc9d726374a07fe",
+      "sha256": "02caff6ea64eabb6069be93e14e464446e412cd7940ac736ffc9d726374a07fe",
+      "verified": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "expected_sha256": "ae3ad8127f4a09cd309044c32b6585817ab148fa2408df91cb0ad2c663c29510",
+      "sha256": "ae3ad8127f4a09cd309044c32b6585817ab148fa2408df91cb0ad2c663c29510",
+      "verified": true
+    }
+  ],
+  "cleanup": {
+    "revoked": true,
+    "local_deleted": true,
+    "browser_token_scratch_cleared": true
+  }
+}
